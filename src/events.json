@@ -3805,5 +3805,35 @@
     "version": "待确认",
     "description": "绳匠前往官方小程序，登录后即可查看调频记录，欢迎绳匠前往体验。",
     "descriptionSource": "announcement"
+  },
+  {
+    "id": "zzz-20",
+    "title": "新歌活动丨《绝区零》音乐平台活动现已开启",
+    "url": "https://y.qq.com/forest/sJTjDD4PFekSEuol/index.html",
+    "game": "绝区零",
+    "gameKey": "zzz",
+    "type": "联动活动",
+    "status": "可访问",
+    "date": "2026.12.01",
+    "dateType": "announcement",
+    "sourceNewsId": "167546",
+    "sourceNewsUrl": "https://zzz.mihoyo.com/news/167546",
+    "coverSourceUrl": "https://fastcdn.mihoyo.com/content-v2/nap/167546/02ab06ce98c7243baecfd4a61f944c2e_1997843306062317579.png",
+    "tags": [
+      "联动活动",
+      "通用",
+      "音乐平台",
+      "游戏内奖励"
+    ],
+    "version": "通用",
+    "description": "《绝区零》「长日终尽」音乐平台活动现已开启，参与活动即可领取限量菲林礼包。活动期间，完成活动任务即可获得限量菲林礼包兑换码奖励。酷狗音乐APP 搜索「绝区零」点击进入「【活动】绝区零」活动页面-「查看兑换码」。",
+    "descriptionSource": "announcement",
+    "startDate": "2026.12.01",
+    "endDate": "2026.12.14",
+    "reward": "《绝区零》「长日终尽」音乐平台活动现已开启，参与活动即可领取限量菲林礼包；活动期间，完成活动任务即可获得限量菲林礼包兑换码奖励；QQ音乐：20菲林礼包（限量10万份，先到先得）；酷狗音乐：20菲林礼包（限量10万份，先到先得）",
+    "startAt": "2026-12-01T12:00+08:00",
+    "endAt": "2026-12-14T23:59+08:00",
+    "timeSource": "announcement",
+    "timeSourceUrl": "https://zzz.mihoyo.com/news/167546"
   }
 ]
