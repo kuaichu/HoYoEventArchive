@@ -3835,5 +3835,26 @@
     "endAt": "2026-12-14T23:59+08:00",
     "timeSource": "announcement",
     "timeSourceUrl": "https://zzz.mihoyo.com/news/167546"
+  },
+  {
+    "id": "ys-61",
+    "title": "原神·提瓦特纪念站现已上线！",
+    "url": "https://act.mihoyo.com/ys/event/e20261204album/index.html",
+    "game": "原神",
+    "gameKey": "ys",
+    "type": "回归活动",
+    "status": "可访问",
+    "date": "2026.12.04",
+    "dateType": "announcement",
+    "sourceNewsId": "167641",
+    "sourceNewsUrl": "https://ys.mihoyo.com/main/news/detail/167641",
+    "coverSourceUrl": "https://fastcdn.mihoyo.com/content-v2/hk4e/167641/0dc45d6d36dde0e3f438385195e18978_1234539898570968658.jpg",
+    "tags": [
+      "回归活动",
+      "v7.2版本"
+    ],
+    "version": "v7.2",
+    "description": "官方网页活动，详情见来源公告。",
+    "coverUrl": "/images/covers/ys-61.jpg"
   }
 ]
