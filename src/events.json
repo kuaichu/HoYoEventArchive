@@ -1078,8 +1078,8 @@
     "startDate": "2025.12.31",
     "endAt": "2026-01-13T23:59+08:00",
     "endDate": "2026.01.13",
-    "timeSource": "announcement",
-    "timeSourceUrl": "https://ys.mihoyo.com/main/news/detail/161806"
+    "timeSource": "activity-config",
+    "timeSourceUrl": "https://fastcdn.mihoyo.com/mi18n/hk4e_cn/m20251203hy1ejx11j4/m20251203hy1ejx11j4-zh-cn.json"
   },
   {
     "id": "ys-5",
@@ -1555,8 +1555,8 @@
     "startDate": "2026.05.20",
     "endAt": "2026-06-02T23:59:59+08:00",
     "endDate": "2026.06.02",
-    "timeSource": "activity-config",
-    "timeSourceUrl": "https://fastcdn.mihoyo.com/mi18n/hk4e_cn/m20260420hy3fyccge8/m20260420hy3fyccge8-zh-cn.json"
+    "timeSource": "announcement",
+    "timeSourceUrl": "https://ys.mihoyo.com/main/news/detail/164277"
   },
   {
     "id": "bh3-1",
@@ -3856,5 +3856,26 @@
     "version": "v7.2",
     "description": "官方网页活动，详情见来源公告。",
     "coverUrl": "/images/covers/ys-61.jpg"
+  },
+  {
+    "id": "sr-61",
+    "title": "4.8版本「来自胶卷的旅客」专题展示页现已上线",
+    "url": "https://act.mihoyo.com/puzzle/hkrpg/e20261204version_958882571e/index.html",
+    "game": "星穹铁道",
+    "gameKey": "sr",
+    "type": "其他活动",
+    "status": "可访问",
+    "date": "2026.12.11",
+    "dateType": "announcement",
+    "sourceNewsId": "168289",
+    "sourceNewsUrl": "https://sr.mihoyo.com/news/168289",
+    "coverSourceUrl": "https://fastcdn.mihoyo.com/content-v2/hkrpg/168289/c4f9c41a456b501c3d91db8bddeb3d7c_5541520412536561919.jpg",
+    "tags": [
+      "v4.8版本"
+    ],
+    "version": "v4.8",
+    "description": "4.8版本「来自胶卷的旅客」专题展示页现已上线，一起看看新版本都有哪些内容吧。",
+    "descriptionSource": "announcement",
+    "coverUrl": "/images/covers/sr-61.jpg"
   }
 ]
